@@ -15,6 +15,22 @@
       }
     ]
   },
+  "anyrender@0.15.1": {
+    "repository": "https://github.com/dioxuslabs/anyrender",
+    "revision": "55d3fc1f9fcc0d62f004aa1dd4851df53098d41f",
+    "files": [
+      {
+        "path": "licenses/cache/dioxuslabs--anyrender--cf0f14776102/LICENSE-APACHE",
+        "url": "https://raw.githubusercontent.com/dioxuslabs/anyrender/55d3fc1f9fcc0d62f004aa1dd4851df53098d41f/LICENSE-APACHE",
+        "sha256": "95bd3988beee069fa2848f648dab43cc6e0b2add2ad6bcb17360caf749802bcc"
+      },
+      {
+        "path": "licenses/cache/dioxuslabs--anyrender--cf0f14776102/LICENSE-MIT",
+        "url": "https://raw.githubusercontent.com/dioxuslabs/anyrender/55d3fc1f9fcc0d62f004aa1dd4851df53098d41f/LICENSE-MIT",
+        "sha256": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652"
+      }
+    ]
+  },
   "anyrender_svg@0.15.0": {
     "repository": "https://github.com/dioxuslabs/anyrender",
     "revision": "cf0f14776102ec775af61bcdcaac2ab345f4fafb",

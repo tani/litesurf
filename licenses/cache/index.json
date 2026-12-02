@@ -470,5 +470,27 @@
         "sha256": "c442cd87211d2bab6c01bce90efc4e8509db3dc712eebf377e44e47f4e1ffded"
       }
     ]
+  },
+  "npm:miniflare@5.20261123.1-beta": {
+    "repository": "https://github.com/cloudflare/workers-sdk",
+    "revision": "4dff55a55a5d801c2cd5cd5321eb3272092ccdb7",
+    "files": [
+      {
+        "path": "licenses/cache/cloudflare--workers-sdk--4dff55a55a5d/LICENSE-MIT",
+        "url": "https://raw.githubusercontent.com/cloudflare/workers-sdk/4dff55a55a5d801c2cd5cd5321eb3272092ccdb7/LICENSE-MIT",
+        "sha256": "9bb3b077cc8628334bab25961223dd8207252c8a56aa054195be38f1c042aaf4"
+      }
+    ]
+  },
+  "npm:workerd@1.20261123.1": {
+    "repository": "https://github.com/cloudflare/workerd",
+    "revision": "4756b99d9697dab382c60cafe52447135d6cef98",
+    "files": [
+      {
+        "path": "licenses/cache/cloudflare--workerd--4756b99d9697/LICENSE",
+        "url": "https://raw.githubusercontent.com/cloudflare/workerd/4756b99d9697dab382c60cafe52447135d6cef98/LICENSE",
+        "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+      }
+    ]
   }
 }

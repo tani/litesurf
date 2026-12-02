@@ -47,6 +47,22 @@
       }
     ]
   },
+  "anyrender_svg@0.16.0": {
+    "repository": "https://github.com/dioxuslabs/anyrender",
+    "revision": "92d2a9ea4f27075f840b6d36a42da8a1ffc1746f",
+    "files": [
+      {
+        "path": "licenses/cache/dioxuslabs--anyrender--cf0f14776102/LICENSE-APACHE",
+        "url": "https://raw.githubusercontent.com/dioxuslabs/anyrender/92d2a9ea4f27075f840b6d36a42da8a1ffc1746f/LICENSE-APACHE",
+        "sha256": "95bd3988beee069fa2848f648dab43cc6e0b2add2ad6bcb17360caf749802bcc"
+      },
+      {
+        "path": "licenses/cache/dioxuslabs--anyrender--cf0f14776102/LICENSE-MIT",
+        "url": "https://raw.githubusercontent.com/dioxuslabs/anyrender/92d2a9ea4f27075f840b6d36a42da8a1ffc1746f/LICENSE-MIT",
+        "sha256": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652"
+      }
+    ]
+  },
   "anyrender_vello_cpu@0.18.0": {
     "repository": "https://github.com/dioxuslabs/anyrender",
     "revision": "cf0f14776102ec775af61bcdcaac2ab345f4fafb",
@@ -150,6 +166,22 @@
       {
         "path": "licenses/cache/dioxuslabs--blitz--92b11f1bd8ab/LICENSE-MIT",
         "url": "https://raw.githubusercontent.com/dioxuslabs/blitz/92b11f1bd8ab7975411328b0406a95a09445b4e7/LICENSE-MIT",
+        "sha256": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652"
+      }
+    ]
+  },
+  "blitz-dom@0.3.0-beta.5": {
+    "repository": "https://github.com/dioxuslabs/blitz",
+    "revision": "846ca67795b1e4fb0952fd05a91d682b44330268",
+    "files": [
+      {
+        "path": "licenses/cache/dioxuslabs--blitz--92b11f1bd8ab/LICENSE-APACHE",
+        "url": "https://raw.githubusercontent.com/dioxuslabs/blitz/846ca67795b1e4fb0952fd05a91d682b44330268/LICENSE-APACHE",
+        "sha256": "95bd3988beee069fa2848f648dab43cc6e0b2add2ad6bcb17360caf749802bcc"
+      },
+      {
+        "path": "licenses/cache/dioxuslabs--blitz--92b11f1bd8ab/LICENSE-MIT",
+        "url": "https://raw.githubusercontent.com/dioxuslabs/blitz/846ca67795b1e4fb0952fd05a91d682b44330268/LICENSE-MIT",
         "sha256": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652"
       }
     ]
@@ -359,6 +391,17 @@
       {
         "path": "licenses/cache/DioxusLabs--taffy--eb6450694f33/LICENSE",
         "url": "https://raw.githubusercontent.com/DioxusLabs/taffy/eb6450694f33e2b7413e40677f230ff63f0fc194/LICENSE",
+        "sha256": "f97daf1a0124413dccf399a4e6626b4b74acd05282f80b6d64ac82225650b77a"
+      }
+    ]
+  },
+  "taffy@0.16.0": {
+    "repository": "https://github.com/DioxusLabs/taffy",
+    "revision": "497de49c200daee81a18ce627bec98d5340ae57a",
+    "files": [
+      {
+        "path": "licenses/cache/DioxusLabs--taffy--eb6450694f33/LICENSE",
+        "url": "https://raw.githubusercontent.com/DioxusLabs/taffy/497de49c200daee81a18ce627bec98d5340ae57a/LICENSE",
         "sha256": "f97daf1a0124413dccf399a4e6626b4b74acd05282f80b6d64ac82225650b77a"
       }
     ]

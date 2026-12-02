@@ -492,5 +492,82 @@
         "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
       }
     ]
+  },
+  "npm:@cspotcode/source-map-support@0.8.1": {
+    "repository": "https://github.com/cspotcode/node-source-map-support",
+    "revision": "2e18ba5aa1cd61c73fc16ed040ce8df1e7e505e1",
+    "files": [
+      {
+        "path": "licenses/cache/cspotcode--node-source-map-support--2e18ba5aa1cd/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/cspotcode/node-source-map-support/2e18ba5aa1cd61c73fc16ed040ce8df1e7e505e1/LICENSE.md",
+        "sha256": "3a7d3bb198e909ed642bd68bd29a7d7c09a636d27a51ec663d35f00c4760ec42"
+      }
+    ]
+  },
+  "npm:@img/colour@1.1.0": {
+    "repository": "https://github.com/lovell/colour",
+    "revision": "179fa91fbdb8786b661f6bfb2b6de2885d4860f8",
+    "files": [
+      {
+        "path": "licenses/cache/lovell--colour--179fa91fbdb8/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/lovell/colour/179fa91fbdb8786b661f6bfb2b6de2885d4860f8/LICENSE.md",
+        "sha256": "e2eaa4603c14cb26f301e88648c12a853fa3f0f5da6d4b0972958c666e7f2ab8"
+      }
+    ]
+  },
+  "npm:@poppinss/colors@4.1.6": {
+    "repository": "https://github.com/poppinss/colors",
+    "revision": "89700f40868e5dcb39d28ee1c50e1064f4bf3bfe",
+    "files": [
+      {
+        "path": "licenses/cache/poppinss--colors--89700f40868e/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/poppinss/colors/89700f40868e5dcb39d28ee1c50e1064f4bf3bfe/LICENSE.md",
+        "sha256": "c21feb678df81fa8336bfb4d7e8e3f928273992cc6743af6178f8979cb8c8d9d"
+      }
+    ]
+  },
+  "npm:@poppinss/dumper@0.6.5": {
+    "repository": "https://github.com/poppinss/dumper",
+    "revision": "d5c6991f90c7f475ac1615dee504722e4fb5ae57",
+    "files": [
+      {
+        "path": "licenses/cache/poppinss--dumper--d5c6991f90c7/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/poppinss/dumper/d5c6991f90c7f475ac1615dee504722e4fb5ae57/LICENSE.md",
+        "sha256": "bba2399e2c617b0577fc3f4e22299367625824959945318b17b39ac3c910ce5f"
+      }
+    ]
+  },
+  "npm:@poppinss/exception@1.2.3": {
+    "repository": "https://github.com/poppinss/exception",
+    "revision": "6e8933ba4397460467dce3a0ad3b0ffa745fd8e2",
+    "files": [
+      {
+        "path": "licenses/cache/poppinss--dumper--d5c6991f90c7/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/poppinss/exception/6e8933ba4397460467dce3a0ad3b0ffa745fd8e2/LICENSE.md",
+        "sha256": "bba2399e2c617b0577fc3f4e22299367625824959945318b17b39ac3c910ce5f"
+      }
+    ]
+  },
+  "npm:youch@4.1.0-beta.10": {
+    "repository": "https://github.com/poppinss/youch",
+    "revision": "97b22fa29e93a91e7833a2ab3ab04ccd35a10364",
+    "files": [
+      {
+        "path": "licenses/cache/poppinss--dumper--d5c6991f90c7/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/poppinss/youch/97b22fa29e93a91e7833a2ab3ab04ccd35a10364/LICENSE.md",
+        "sha256": "bba2399e2c617b0577fc3f4e22299367625824959945318b17b39ac3c910ce5f"
+      }
+    ]
+  },
+  "npm:youch-core@0.3.3": {
+    "repository": "https://github.com/poppinss/youch-core",
+    "revision": "c8ba30227c902ee5c0d9231b5afd9604886706c3",
+    "files": [
+      {
+        "path": "licenses/cache/poppinss--youch-core--c8ba30227c90/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/poppinss/youch-core/c8ba30227c902ee5c0d9231b5afd9604886706c3/LICENSE.md",
+        "sha256": "26e09f87efc06dfbe7a0ea183dd0fcc1bd2811c889d183d23df92af15625dfa1"
+      }
+    ]
   }
 }
